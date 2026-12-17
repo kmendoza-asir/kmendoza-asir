@@ -1,16 +1,21 @@
-## Hi there 👋
+#Hola, Soy Kevin Esteban Mendoza 👋
 
-<!--
-**kmendoza-asir/kmendoza-asir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Futuro estudiante de **ASIR** en Madrid,
 
-Here are some ideas to get you started:
+## Lo que estoy aprendiendo
+- Linux y Windows Server
+- Redes: DNS, DHCP, VLANs, routers y switches
+- Base de datos: SQL, MySQL y PostgreSQL
+- Seguridad: firewall, VPN, permisos y copias de seguridad
+- Automatizacion con Bash, PowerShell y Python
+- Cloud inicial con AWS/AZURE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portafolio en contruccion 
+Durante el ciclo ire publicando proyectos practicos con diagramas, capturas, scripts y documentacion: 
+
+1. Laboratorio Linux + Windows Server
+2. Red de un pyme simulada
+3. Servidor web + Base de datos ç
+4. Automatizacion con Bash, PowerShell y Python
+5. Seguridad y acceso remoto con VPN
+6. Despliegue Cloud inicial 
